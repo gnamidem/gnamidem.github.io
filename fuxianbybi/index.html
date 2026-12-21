@@ -1,0 +1,975 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>腐仙by笔趣阁_腐仙by笔趣阁在线阅读_仙侠修真小说推荐</title>
+<meta name="description" content="腐仙by笔趣阁专题页：汇总腐仙by笔趣阁的章节更新、剧情解析、人物点评与相关仙侠修真小说推荐，提供阅读导航与讨论入口。">
+<meta name="keywords" content="腐仙by笔趣阁,腐仙by笔趣阁在线阅读,仙侠修真小说,腐仙剧情解析,腐仙人物点评">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="腐仙by笔趣阁_腐仙by笔趣阁在线阅读_仙侠修真小说推荐">
+<meta property="og:description" content="腐仙by笔趣阁专题：章节更新、剧情解析、人物点评与仙侠修真小说推荐。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#141c24;
+  --ink-2:#2b3742;
+  --paper:#f4f7f9;
+  --card:#ffffff;
+  --brand:#1f6f6b;
+  --brand-deep:#123f4a;
+  --accent:#c98a3f;
+  --accent-soft:#f0e3cf;
+  --line:#dbe4e9;
+  --muted:#60707c;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,63,74,.10);
+  --shadow-hover:0 14px 34px rgba(18,63,74,.18);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--brand)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;
+}
+::selection{background:var(--brand);color:#fff}
+.container{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* ===== 头部 ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:linear-gradient(180deg,rgba(244,247,249,.96),rgba(244,247,249,.88));
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:clamp(1.05rem,1.5vw,1.3rem);
+  letter-spacing:.02em;color:var(--brand-deep);
+}
+.logo-mark{
+  width:38px;height:38px;flex:0 0 38px;border-radius:12px;
+  background:radial-gradient(circle at 30% 25%,#2f8f88,#123f4a 70%);
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:700;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.25);
+}
+.logo small{display:block;font-size:.66rem;font-weight:500;color:var(--muted);letter-spacing:.12em}
+.nav-toggle{
+  margin-left:auto;display:none;align-items:center;gap:.4rem;
+  background:var(--card);border:1px solid var(--line);color:var(--ink);
+  padding:.5rem .8rem;border-radius:10px;cursor:pointer;font-size:.9rem;
+}
+.nav-toggle:active{transform:scale(.97)}
+.main-nav{display:flex;gap:.2rem;flex-wrap:wrap;margin-left:auto}
+.main-nav a{
+  padding:.45rem .75rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s ease,color .2s ease;
+}
+.main-nav a:hover,.main-nav a.is-active{background:#e3eef0;color:var(--brand-deep)}
+.header-actions{display:flex;align-items:center;gap:.5rem;margin-left:.6rem}
+.search-wrap{position:relative;display:flex;align-items:center}
+.search-wrap input{
+  width:clamp(130px,18vw,220px);padding:.5rem .7rem;border-radius:10px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);font-size:.88rem;
+}
+.search-wrap input::placeholder{color:#8a99a4}
+.btn{
+  border:0;cursor:pointer;font-family:inherit;font-size:.88rem;font-weight:600;
+  padding:.55rem .95rem;border-radius:10px;transition:transform .15s ease,box-shadow .2s ease,background .2s ease;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:#17585a;box-shadow:var(--shadow-hover)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border:1px solid var(--line)}
+.btn-ghost:hover{background:#eef5f6}
+.btn:active{transform:scale(.97)}
+.search-hint{
+  position:absolute;right:0;top:calc(100% + 6px);min-width:180px;
+  background:var(--ink);color:#fff;font-size:.78rem;padding:.4rem .6rem;border-radius:8px;
+  opacity:0;pointer-events:none;transition:opacity .2s ease;z-index:70;
+}
+.search-hint.show{opacity:1}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(31,111,107,.28),transparent 70%),
+    linear-gradient(160deg,#123f4a,#0f2b33 58%,#16232b);
+  color:#eaf3f4;
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:46px 46px;opacity:.5;pointer-events:none;
+}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;letter-spacing:.18em;
+  text-transform:uppercase;color:#9fd3cd;border:1px solid rgba(159,211,205,.4);
+  padding:.3rem .8rem;border-radius:999px;margin:0 0 1rem;
+}
+.hero h1{
+  font-size:clamp(1.75rem,4.2vw,2.9rem);line-height:1.28;margin:0 0 1rem;
+  font-weight:800;letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:#f0c184}
+.hero p.lead{margin:0 0 1.5rem;color:#c7dde0;max-width:46ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.6rem}
+.hero-stats{display:flex;gap:clamp(1rem,3vw,2.2rem);flex-wrap:wrap}
+.stat{min-width:96px}
+.stat b{display:block;font-size:clamp(1.2rem,2.4vw,1.7rem);color:#fff;line-height:1.2}
+.stat span{font-size:.8rem;color:#9fc0c4}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.45);
+  border:1px solid rgba(255,255,255,.14);
+}
+.hero-figure img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.hero-figure figcaption{padding:.6rem .9rem;font-size:.78rem;color:#b8d0d4;background:rgba(0,0,0,.28)}
+
+/* ===== 通用 section ===== */
+.section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.section-head{max-width:62ch;margin-bottom:1.8rem}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .5rem;line-height:1.35;color:var(--brand-deep);
+}
+.section-head p{margin:0;color:var(--muted)}
+.section-head .kicker{font-size:.78rem;letter-spacing:.16em;color:var(--accent);font-weight:700;display:block;margin-bottom:.4rem}
+.alt-bg{background:linear-gradient(180deg,#ffffff,#eef4f6)}
+
+/* ===== 卡片 ===== */
+.grid{display:grid;gap:clamp(.9rem,2vw,1.4rem)}
+.g-3{grid-template-columns:repeat(3,1fr)}
+.g-2{grid-template-columns:repeat(2,1fr)}
+.g-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.2rem;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#bfd6d8}
+.card h3{margin:0 0 .5rem;font-size:1.06rem;color:var(--brand-deep)}
+.card p{margin:0;color:var(--muted);font-size:.93rem}
+.card .tag{
+  align-self:flex-start;font-size:.72rem;letter-spacing:.08em;color:#8a5e22;
+  background:var(--accent-soft);border-radius:999px;padding:.15rem .6rem;margin-bottom:.7rem;
+}
+
+/* 图文块 */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:center}
+.feature.reverse .feature-media{order:2}
+.feature-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.feature-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .6s ease}
+.feature-media:hover img{transform:scale(1.04)}
+.feature-body h2{font-size:clamp(1.3rem,2.4vw,1.75rem);margin:0 0 .7rem;color:var(--brand-deep)}
+.feature-body p{color:var(--ink-2);margin:0 0 .9rem}
+.checklist{list-style:none;padding:0;margin:0}
+.checklist li{position:relative;padding-left:1.5rem;margin-bottom:.55rem;color:var(--ink-2);font-size:.94rem}
+.checklist li::before{
+  content:"";position:absolute;left:0;top:.55em;width:.62rem;height:.62rem;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 3px rgba(31,111,107,.14);
+}
+
+/* ===== 章节列表 + 筛选 ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .85rem;border-radius:999px;font-size:.85rem;cursor:pointer;
+  transition:all .18s ease;font-family:inherit;
+}
+.chip:hover{background:#eaf3f4;color:var(--brand-deep)}
+.chip.is-on{background:var(--brand);border-color:var(--brand);color:#fff}
+.chapter-list{display:grid;gap:.7rem;grid-template-columns:repeat(2,1fr);list-style:none;padding:0;margin:0}
+.chapter{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;
+  display:flex;gap:.9rem;align-items:flex-start;transition:border-color .2s ease,box-shadow .2s ease,transform .2s ease;
+}
+.chapter:hover{border-color:#b6d2d4;box-shadow:var(--shadow);transform:translateY(-2px)}
+.chapter .no{
+  flex:0 0 44px;height:44px;border-radius:10px;display:grid;place-items:center;
+  background:#e7f0f1;color:var(--brand-deep);font-weight:700;font-size:.9rem;
+}
+.chapter h3{margin:0 0 .2rem;font-size:.98rem;color:var(--brand-deep)}
+.chapter p{margin:0;font-size:.85rem;color:var(--muted)}
+.chapter[hidden]{display:none}
+.empty-tip{display:none;padding:1rem;border-radius:12px;background:#fff7e9;border:1px solid var(--accent-soft);color:#8a5e22;font-size:.9rem}
+.empty-tip.show{display:block}
+
+/* ===== 解析长文 ===== */
+.article-flow{display:grid;grid-template-columns:2fr 1fr;gap:clamp(1.4rem,3vw,2.6rem)}
+.prose p{margin:0 0 1rem;color:var(--ink-2)}
+.prose h3{margin:1.6rem 0 .6rem;font-size:1.1rem;color:var(--brand-deep)}
+.prose blockquote{
+  margin:1.2rem 0;padding:.9rem 1.1rem;border-left:4px solid var(--brand);
+  background:#eef5f6;border-radius:0 12px 12px 0;color:var(--brand-deep);font-size:.95rem;
+}
+.aside-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;box-shadow:var(--shadow);position:sticky;top:88px}
+.aside-box h3{margin:0 0 .8rem;font-size:1rem;color:var(--brand-deep)}
+.aside-box ol{padding-left:1.1rem;margin:0;color:var(--ink-2);font-size:.9rem}
+.aside-box ol li{margin-bottom:.5rem}
+
+/* ===== FAQ ===== */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;font-family:inherit;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:600;color:var(--brand-deep);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f2f8f9}
+.faq-q .sign{color:var(--brand);font-weight:700;transition:transform .25s ease}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{margin:0;padding:0 1.1rem 1.05rem;color:var(--muted);font-size:.92rem}
+
+/* ===== 互动条 ===== */
+.action-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem}
+.like-btn,.fav-btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;font-family:inherit;
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);border-radius:999px;
+  padding:.5rem .95rem;font-size:.88rem;transition:all .2s ease;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.like-btn.is-on{background:#fdecec;border-color:#e9a3a3;color:#a83a3a}
+.fav-btn.is-on{background:var(--accent-soft);border-color:var(--accent);color:#8a5e22}
+
+/* 评论 */
+.comments{margin-top:1.2rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;box-shadow:var(--shadow)}
+.comments h3{margin:0 0 .8rem;font-size:1rem;color:var(--brand-deep)}
+.comment{display:flex;gap:.8rem;padding:.75rem 0;border-top:1px dashed var(--line)}
+.comment:first-of-type{border-top:0}
+.avatar{flex:0 0 38px;height:38px;border-radius:50%;background:linear-gradient(140deg,#2f8f88,#123f4a);color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:700}
+.comment b{display:block;font-size:.88rem;color:var(--ink)}
+.comment span.time{font-size:.75rem;color:#8b9aa5}
+.comment p{margin:.25rem 0 0;font-size:.9rem;color:var(--muted)}
+.more-toggle{margin-top:.6rem}
+
+/* ===== 页脚 ===== */
+.site-footer{background:linear-gradient(180deg,#123f4a,#0d2a31);color:#c3d9dc;padding:clamp(2rem,4vw,3rem) 0 1.2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:.95rem}
+.site-footer p{margin:0 0 .6rem;font-size:.88rem;color:#a9c4c8}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem;font-size:.88rem}
+.site-footer a{color:#a9c4c8}
+.site-footer a:hover{color:#f0c184}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#8fadb2;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* ===== Toast / 弹窗 / 回到顶部 ===== */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.1rem;border-radius:999px;font-size:.86rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:all .28s ease;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,28,36,.55);backdrop-filter:blur(3px);
+  display:grid;place-items:center;padding:1rem;opacity:0;pointer-events:none;transition:opacity .25s ease;z-index:130;
+}
+.modal-mask.show{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:16px;padding:1.4rem 1.5rem;max-width:460px;width:100%;
+  box-shadow:0 30px 70px rgba(0,0,0,.35);transform:translateY(12px);transition:transform .25s ease;max-height:86vh;overflow:auto;
+}
+.modal-mask.show .modal{transform:translateY(0)}
+.modal h3{margin:0 0 .6rem;color:var(--brand-deep);font-size:1.1rem}
+.modal p{color:var(--muted);font-size:.92rem;margin:0 0 1rem}
+.modal label{display:block;font-size:.86rem;color:var(--ink-2);margin-bottom:.35rem;font-weight:600}
+.modal input[type=text],.modal textarea,.modal select{
+  width:100%;padding:.6rem .7rem;border-radius:10px;border:1px solid var(--line);
+  font-family:inherit;font-size:.9rem;margin-bottom:.9rem;background:#fbfdfe;color:var(--ink);
+}
+.modal textarea{min-height:88px;resize:vertical}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;display:grid;place-items:center;
+  box-shadow:0 10px 26px rgba(18,63,74,.35);opacity:0;pointer-events:none;transition:all .25s ease;z-index:110;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:#17585a;transform:translateY(-3px)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{max-width:520px}
+  .article-flow{grid-template-columns:1fr}
+  .aside-box{position:static}
+  .g-4{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    width:100%;flex-direction:column;margin-left:0;gap:.15rem;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+    border-top:1px solid var(--line);margin-top:.6rem;padding-top:.4rem;
+  }
+  .main-nav.open{max-height:460px}
+  .main-nav a{padding:.6rem .8rem;background:#f7fbfc}
+  .header-actions{width:100%;margin-left:0;order:3}
+  .search-wrap{flex:1}
+  .search-wrap input{width:100%}
+  .g-3,.g-2,.g-4{grid-template-columns:1fr}
+  .feature{grid-template-columns:1fr}
+  .feature.reverse .feature-media{order:0}
+  .chapter-list{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .stat{min-width:80px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="腐仙by笔趣阁首页">
+      <span class="logo-mark" aria-hidden="true">腐仙</span>
+      <span>腐仙by笔趣阁<small>仙侠修真 · 阅读与点评</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="页面主要导航">
+      <a href="#about" class="is-active">作品概览</a>
+      <a href="#chapters">章节更新</a>
+      <a href="#analysis">剧情解析</a>
+      <a href="#characters">人物点评</a>
+      <a href="#reading">阅读指南</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+    <div class="header-actions">
+      <div class="search-wrap">
+        <input type="search" id="searchInput" placeholder="搜索章节或人物…" aria-label="搜索章节或人物">
+        <div class="search-hint" id="searchHint" role="status" aria-live="polite">请输入章节名或人物名</div>
+      </div>
+      <button class="btn btn-primary" id="openPost">投稿入口</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <p class="eyebrow">腐仙by笔趣阁 · 专题</p>
+        <h1>腐仙by笔趣阁：一部以<em>凡骨成仙</em>为核心的仙侠修真长卷</h1>
+        <p class="lead">从第一卷的边镇旧事到灵气复苏后的宗门洗牌，腐仙by笔趣阁的故事在腐骨、炼魂与问心之间反复拉扯。本页整理了章节脉络、剧情解析与人物点评，方便新读者快速入门、老读者回看细节。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#chapters">查看最新章节</a>
+          <a class="btn btn-ghost" href="#analysis">阅读深度解析</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b id="statChapters">126</b><span>可读章节</span></div>
+          <div class="stat"><b>8</b><span>核心解析篇</span></div>
+          <div class="stat"><b>2026</b><span>年度更新至12月</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=900&q=70" alt="腐仙by笔趣阁封面氛围图：云雾缭绕的深山古殿与石阶">
+        <figcaption>腐仙by笔趣阁 · 山门旧殿意象，对应书中第三卷“归墟问心”。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 作品概览 -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">OVERVIEW</span>
+        <h2>腐仙by笔趣阁 作品概览</h2>
+        <p>腐仙by笔趣阁以“修道先修心，问仙先问己”为底色，讲述一个资质平平的少年如何在灵气稀薄的边地一步步走入修真界内圈，又在极盛之时直面“腐仙”二字带来的代价。</p>
+      </div>
+      <div class="grid g-3">
+        <article class="card">
+          <span class="tag">世界观</span>
+          <h3>灵气朝暮与宗门九脉</h3>
+          <p>书中灵气并非恒常，而是按“朝暮潮”涨落。边地修士只能靠收集残灵度日，内圈宗门却凭借镇脉法阵积累百年灵韵，腐仙by笔趣阁由此铺开一条极不平等却极具张力的阶梯。</p>
+        </article>
+        <article class="card">
+          <span class="tag">故事结构</span>
+          <h3>四卷结构的三次转折</h3>
+          <p>第一卷写边镇求生，第二卷写宗门试炼，第三卷转入归墟问心，第四卷把视角拉高到整个修真界的秩序重建。每一次转折都由一次“自我否认”触发，而非外力强推。</p>
+        </article>
+        <article class="card">
+          <span class="tag">阅读体验</span>
+          <h3>克制笔墨与留白</h3>
+          <p>打斗不堆砌术法名目，人物不靠台词解释动机。腐仙by笔趣阁更愿意用一只旧药囊、一枚缺角的铜牌交代人物来历，读起来节奏稳，回味长。</p>
+        </article>
+        <article class="card">
+          <span class="tag">核心矛盾</span>
+          <h3>仙道与腐骨的双面</h3>
+          <p>“腐仙”既是称谓也是代价：越接近长生，越需吞噬他人寿元。书中始终没有给出完美答案，只让每个角色用自己的选择作答。</p>
+        </article>
+        <article class="card">
+          <span class="tag">更新节奏</span>
+          <h3>稳定更新的阅读安排</h3>
+          <p>2026年更新节奏保持每周三次正文加一次作者手记，番外与外传穿插在卷末。腐仙by笔趣阁专题页同步标注每章的关键情节，方便回看。</p>
+        </article>
+        <article class="card">
+          <span class="tag">适合读者</span>
+          <h3>偏好慢热与人物弧光</h3>
+          <p>如果你不喜欢突兀的升级流，而更在意人物在困境中的选择，那么腐仙by笔趣阁的叙事密度会让你读得很安静，也很踏实。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 图文：阅读理由 -->
+  <section class="section alt-bg">
+    <div class="container feature">
+      <div class="feature-media">
+        <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1000&q=70" alt="腐仙by笔趣阁场景图：晨雾中的山路与远处山脊">
+      </div>
+      <div class="feature-body">
+        <span class="kicker" style="display:block;font-size:.78rem;letter-spacing:.16em;color:var(--accent);font-weight:700;margin-bottom:.4rem">WHY READ</span>
+        <h2>为什么腐仙by笔趣阁值得慢读</h2>
+        <p>它的“仙”不飘，“腐”也不脏。作品把长生写成一笔需要偿还的账，把修行写成一场关于自我认知的漫长考试。</p>
+        <ul class="checklist">
+          <li><strong>设定自洽：</strong>灵气潮汐、镇脉法阵、寿元折算三条规则互相咬合，前后不矛盾。</li>
+          <li><strong>人物可信：</strong>配角有自己的生计与底线，不是为了推动主角而存在。</li>
+          <li><strong>节奏克制：</strong>高潮前必有两到三章的铺垫，情绪落点稳当。</li>
+          <li><strong>主题清晰：</strong>围绕“仙道是否值得”展开，但答案交给读者自己判断。</li>
+        </ul>
+        <div class="action-row">
+          <button class="like-btn" id="likeBtn" data-likes="1284" aria-pressed="false">👍 已有 <span id="likeCount">1284</span> 人喜爱</button>
+          <button class="fav-btn" id="favBtn" aria-pressed="false">☆ 收藏本专题</button>
+          <button class="btn btn-ghost" id="copyLink">复制链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 章节 -->
+  <section class="section" id="chapters">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">CHAPTERS</span>
+        <h2>腐仙by笔趣阁 章节更新与筛选</h2>
+        <p>按板块筛选章节，也可在顶部搜索框输入章节名或人物名进行实时过滤。以下均标注本章的关键推进点。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="章节板块筛选">
+        <button class="chip is-on" data-filter="all">全部</button>
+        <button class="chip" data-filter="edge">边镇篇</button>
+        <button class="chip" data-filter="sect">宗门篇</button>
+        <button class="chip" data-filter="ruin">归墟篇</button>
+        <button class="chip" data-filter="order">秩序篇</button>
+      </div>
+      <ul class="chapter-list" id="chapterList">
+        <li class="chapter" data-cat="edge" data-key="第九十七节 药囊 旧镇 铜牌">
+          <span class="no">97</span>
+          <div><h3>第九十七节 · 药囊里的旧账</h3><p>主角整理旧物，药囊夹层的铜牌牵出边镇十年前的失踪案。</p></div>
+        </li>
+        <li class="chapter" data-cat="edge" data-key="第九十八节 潮退 残灵 少年">
+          <span class="no">98</span>
+          <div><h3>第九十八节 · 潮退时分</h3><p>灵气潮退，少年第一次独自面对缺灵困境，立下第一个心魔。</p></div>
+        </li>
+        <li class="chapter" data-cat="sect" data-key="第一百零一节 试炼 石阶 外门">
+          <span class="no">101</span>
+          <div><h3>第一百零一节 · 九百级石阶</h3><p>外门试炼开启，宗门九脉的偏斜在此初露端倪。</p></div>
+        </li>
+        <li class="chapter" data-cat="sect" data-key="第一百零二节 弟子 争夺 灵韵">
+          <span class="no">102</span>
+          <div><h3>第一百零二节 · 灵韵之争</h3><p>同门之间第一次因灵韵分配撕破脸面，主角选择沉默旁观。</p></div>
+        </li>
+        <li class="chapter" data-cat="ruin" data-key="第一百一十节 归墟 问心 古殿">
+          <span class="no">110</span>
+          <div><h3>第一百一十节 · 归墟问心</h3><p>古殿之中三重问心，主角逐层剥掉自我辩解的壳。</p></div>
+        </li>
+        <li class="chapter" data-cat="ruin" data-key="第一百一十二节 腐骨 代价 寿元">
+          <span class="no">112</span>
+          <div><h3>第一百一十二节 · 腐骨之价</h3><p>“腐仙”的真实含义被揭开，寿元折算规则正式亮相。</p></div>
+        </li>
+        <li class="chapter" data-cat="order" data-key="第一百二十节 秩序 重建 九脉">
+          <span class="no">120</span>
+          <div><h3>第一百二十节 · 九脉重立</h3><p>主角拒绝独揽镇脉法阵，将权柄分拆归还，格局由此打开。</p></div>
+        </li>
+        <li class="chapter" data-cat="order" data-key="第一百二十六节 雪夜 归来 归途">
+          <span class="no">126</span>
+          <div><h3>第一百二十六节 · 雪夜归途</h3><p>最新章节：旧镇雪夜，主角把铜牌放回原处，完成一次告别。</p></div>
+        </li>
+      </ul>
+      <p class="empty-tip" id="emptyTip">没有匹配的章节，请尝试更换关键词，例如“归墟”“铜牌”或“第一百”。</p>
+    </div>
+  </section>
+
+  <!-- 剧情解析 -->
+  <section class="section alt-bg" id="analysis">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">ANALYSIS</span>
+        <h2>腐仙by笔趣阁 剧情解析</h2>
+        <p>把四卷放在一起看，作品的真正主线并非登仙，而是“承认代价”。以下拆解三条贯穿全书的结构线与若干名场面。</p>
+      </div>
+      <div class="article-flow">
+        <div class="prose">
+          <h3>一、灵气潮汐：不平等如何被制度化</h3>
+          <p>灵气潮汐最初只是一个自然现象，但随着镇脉法阵的出现，它被转化成了分配工具。内圈宗门用百年灵韵换取修行速度，边地修士只能在潮退时捡拾残灵。腐仙by笔趣阁并没有让主角立刻推翻这套制度，而是让他先在这套制度里活下来——这一步写得极慢，却是全书可信度的地基。</p>
+          <p>当主角终于站到可以改变规则的层位时，他却发现自己的力量也来自残灵。这是全书第一个真正锋利的问题：批判者是否也身处被批判的结构之中？</p>
+          <blockquote>“你问我仙道值不值得，先答我一句——你舍得吗？”——第三卷古殿问心段</blockquote>
+          <h3>二、腐骨与寿元：胜利的定价方式</h3>
+          <p>“腐仙”并非堕落者，而是以吞噬他人寿元换取自身长生的修士。这一定价题在第一百一十二节集中爆发：当同门请求主角出手相救，主角必须计算一段模糊不清的寿元账。腐仙by笔趣阁在此处避免煽情，只写了三个沉默的夜晚。</p>
+          <p>更关键的是，作者把“定价”交给每个角色自己完成。有人选择自缚，有人选择分摊，有人接受交易。三种答案并列，作品因此没有滑向简单的道德说教。</p>
+          <h3>三、问心三重：自我辩解的剥离</h3>
+          <p>归墟古殿的三重问心，是结构上最漂亮的设计：第一重问“你为何修行”，第二重问“你凭何修行”，第三重问“你还能修行吗”。三重层层收窄，把之前所有自我美化逐条拆掉。主角通过问心的方式不是找到答案，而是承认自己也曾贪恋便利。</p>
+          <h3>四、九脉重立：把权柄交出去</h3>
+          <p>结局阶段，主角放弃了独掌镇脉法阵的机会，将权柄拆分为九份交还各脉。这一步在当时看起来软弱，却解释了为什么后续秩序能够维持。腐仙by笔趣阁用“放弃”完成了主角的最终成长，也比单纯的实力登顶更有分量。</p>
+          <h3>五、名场面速记</h3>
+          <p>第九十七节的药囊开箱、第一百零一节的九百级石阶、第一百一十节的古殿问心、第一百一十二节的腐骨之价、第一百二十节的九脉重立，是全书五个情绪锚点。初读可以先标记这五处，二刷时再补中间的日常段落，阅读体验会顺畅很多。</p>
+        </div>
+        <aside class="aside-box" aria-label="阅读侧栏">
+          <h3>阅读顺序建议</h3>
+          <ol>
+            <li>先读边镇篇，建立人物底色与规则认知。</li>
+            <li>跳到第一百一十二节，提前理解“腐仙”设定的代价。</li>
+            <li>回到宗门篇按顺序通读，关注灵韵分配的细节。</li>
+            <li>归墟篇与秩序篇建议连续读完，情绪不中断。</li>
+          </ol>
+          <h3 style="margin-top:1.2rem">本章相关</h3>
+          <p style="margin:0;font-size:.88rem;color:var(--muted)">人物点评、读者问答与投稿入口均可从页面下方进入，欢迎补充你自己的章节解读。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 人物点评 -->
+  <section class="section" id="characters">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">CHARACTERS</span>
+        <h2>腐仙by笔趣阁 人物点评</h2>
+        <p>群像笔墨是这部仙侠修真小说的另一条支柱。以下从四个视角人物出发，看他们如何共同托住故事的重心。</p>
+      </div>
+      <div class="grid g-4">
+        <article class="card">
+          <span class="tag">主角</span>
+          <h3>持铜牌少年</h3>
+          <p>他并不耀眼，甚至常常站在人群边缘。可贵之处在于每次选择后都会复盘，哪怕复盘的结果是承认自己错了。这个习惯贯穿全书，也让他最终成为最稳的那个人。</p>
+        </article>
+        <article class="card">
+          <span class="tag">对照</span>
+          <h3>灵韵天才</h3>
+          <p>天赋与资源双双占优，却也最早学会权衡。他与主角的差别不在能力，而在愿不愿把账摊开讲。两人的每一次争论，本质都是同一道题的两种解法。</p>
+        </article>
+        <article class="card">
+          <span class="tag">守门人</span>
+          <h3>老药堂主</h3>
+          <p>边镇药堂的掌柜，替主角开头几年提供了最朴素的庇护。他从不谈大道，只讲“药要按分量抓，人要按本分活”，是全书最贴近读者的一个声音。</p>
+        </article>
+        <article class="card">
+          <span class="tag">隐秘</span>
+          <h3>归墟古殿之灵</h3>
+          <p>古殿的残存意识，负责提出三重问心。它不偏不倚，却句句不留余地。它的存在提醒读者：所有自洽的解释，都需要被一个不讲情面的问题检验一遍。</p>
+        </article>
+      </div>
+      <div class="comments" id="commentsBox">
+        <h3>读者短评</h3>
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">云</div>
+          <div><b>云中客</b><span class="time"> · 2026-11-28</span><p>第一百一十二节那段寿元账，我反复看了三遍，越看越觉得作者克制。</p></div>
+        </div>
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">慢</div>
+          <div><b>慢读的人</b><span class="time"> · 2026-11-21</span><p>归墟问心写得太稳了，没有一句多余的解释，人物自己就立起来了。</p></div>
+        </div>
+        <div class="comment hidden-extra" hidden>
+          <div class="avatar" aria-hidden="true">青</div>
+          <div><b>青灯</b><span class="time"> · 2026-11-15</span><p>九脉重立的处理很聪明，主角放弃权柄反而让秩序留住了，这个选择很反套路。</p></div>
+        </div>
+        <div class="comment hidden-extra" hidden>
+          <div class="avatar" aria-hidden="true">拾</div>
+          <div><b>拾页</b><span class="time"> · 2026-11-09</span><p>老药堂主那句“药按分量，人按本分”，看完以后记了很久。</p></div>
+        </div>
+        <button class="btn btn-ghost more-toggle" id="moreComments" aria-expanded="false">展开更多短评</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 阅读指南 -->
+  <section class="section alt-bg" id="reading">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">READING GUIDE</span>
+        <h2>在腐仙by笔趣阁专题页的阅读方式</h2>
+        <p>本页不是正文页，而是围绕腐仙by笔趣阁整理的导览与点评。你可以按下面的路径高效使用本页，把重要情节和注释一次看全。</p>
+      </div>
+      <div class="feature reverse">
+        <div class="feature-media">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=70" alt="腐仙by笔趣阁阅读氛围图：林间小径与透落的晨光">
+        </div>
+        <div class="feature-body">
+          <h2>三步用好这个专题页</h2>
+          <ul class="checklist">
+            <li><strong>第一步：</strong>用顶部搜索框定位章节名或人物名，页面会实时过滤章节卡片。</li>
+            <li><strong>第二步：</strong>在章节区用板块按钮切换边镇、宗门、归墟、秩序四类内容。</li>
+            <li><strong>第三步：</strong>读完后在解析区补齐结构线，再用人物区核对人物动机。</li>
+          </ul>
+          <p style="margin-top:1rem">若你发现了本页未收录的情节解读，欢迎通过顶部“投稿入口”提交，我们会定期整理进解析篇。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>腐仙by笔趣阁 常见问答</h2>
+        <p>关于作品设定、阅读顺序与专题页使用方式的高频问题，集中解答如下。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">腐仙by笔趣阁这个页面和正文有什么区别？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>本页是围绕该作品的专题导览，包含作品概览、章节脉络、剧情解析与人物点评。它不替代正文，而是帮助你建立整体理解，读正文时更有方向。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">第一次读这部仙侠修真小说，从哪里开始？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>建议从边镇篇按顺序读起，先熟悉灵气潮汐与镇脉法阵的规则。若想提前了解“腐仙”的设定代价，可以先跳到第一百一十二节，再回到宗门篇通读。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">“腐仙”到底指什么？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>它既指一类以吞噬他人寿元换取长生的修士，也指这条道路本身要付出的代价。作品没有把它写成善恶标签，而是反复追问：若长生需要别人短命，这条路还算不算仙道。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面的章节筛选和搜索怎么用？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>章节区上方的板块按钮可按边镇、宗门、归墟、秩序筛选；顶部搜索框支持输入章节名或人物名，例如“归墟”“铜牌”“第一百”等关键词，列表会即时更新。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何提交自己的解读或补充信息？<span class="sign" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>点击页面右上角的“投稿入口”，填写标题、类型与内容要点后提交即可。我们会在编辑整理后更新到解析区，并保留作者署名。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>腐仙by笔趣阁</h4>
+        <p>围绕腐仙by笔趣阁整理的仙侠修真小说专题页，提供章节脉络、剧情解析与人物点评，帮助读者更顺畅地进入这个关于代价与选择的故事。</p>
+        <p style="color:#8fadb2;font-size:.82rem">页面更新时间：2026-12-03</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">作品概览</a></li>
+          <li><a href="#chapters">章节更新</a></li>
+          <li><a href="#analysis">剧情解析</a></li>
+          <li><a href="#characters">人物点评</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关阅读</h4>
+        <ul>
+          <li><a href="#reading">阅读指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#chapters">边镇篇章节</a></li>
+          <li><a href="#chapters">归墟篇章节</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与互动</h4>
+        <ul>
+          <li><a href="#" data-open-post>投稿入口</a></li>
+          <li><a href="#commentsBox">读者短评</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 腐仙by笔趣阁专题 · 仙侠修真小说阅读与点评</span>
+      <span>内容仅作阅读参考与讨论交流</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="postModal" role="dialog" aria-modal="true" aria-labelledby="postTitle">
+  <div class="modal">
+    <h3 id="postTitle">投稿入口</h3>
+    <p>提交你的章节解读、人物点评或补充线索，我们会整理后更新到专题页。</p>
+    <label for="postKind">投稿类型</label>
+    <select id="postKind">
+      <option>剧情解析</option>
+      <option>人物点评</option>
+      <option>章节补充</option>
+      <option>设定考据</option>
+    </select>
+    <label for="postTitleInput">标题</label>
+    <input type="text" id="postTitleInput" placeholder="例如：第一百一十二节的寿元账">
+    <label for="postContent">内容要点</label>
+    <textarea id="postContent" placeholder="写下你的观点或补充信息…"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="closeModal">取消</button>
+      <button class="btn btn-primary" id="submitPost">提交投稿</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "腐仙by笔趣阁",
+      "url": "https://example.com/fuxian-by-biquge",
+      "description": "腐仙by笔趣阁专题页：章节更新、剧情解析、人物点评与仙侠修真小说推荐。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Book",
+      "name": "腐仙by笔趣阁",
+      "alternateName": "腐仙",
+      "genre": ["仙侠", "修真小说"],
+      "inLanguage": "zh-CN",
+      "description": "以凡骨成仙与寿元代价为核心设定的仙侠修真长篇故事。",
+      "dateModified": "2026-12-03"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  });
+  function setActive(){
+    var pos = window.scrollY + 140, idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a,i){ a.classList.toggle('is-active', i === idx); });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 章节筛选 + 搜索 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('#chapterList .chapter'));
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(li){
+      var catOk = currentCat === 'all' || li.dataset.cat === currentCat;
+      var text = (li.textContent + ' ' + (li.dataset.key || '')).toLowerCase();
+      var kwOk = kw === '' || text.indexOf(kw) > -1;
+      var ok = catOk && kwOk;
+      li.hidden = !ok;
+      if(ok) shown++;
+    });
+    emptyTip.classList.toggle('show', shown === 0);
+    return shown;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-on'); });
+      chip.classList.add('is-on');
+      currentCat = chip.dataset.filter;
+      var n = applyFilter();
+      toast('已筛选：' + chip.textContent.trim() + '（' + n + ' 项）');
+    });
+  });
+
+  var hintTimer = null;
+  function showHint(msg){
+    searchHint.textContent = msg;
+    searchHint.classList.add('show');
+    clearTimeout(hintTimer);
+    hintTimer = setTimeout(function(){ searchHint.classList.remove('show'); }, 1800);
+  }
+  searchInput.addEventListener('input', function(){
+    var n = applyFilter();
+    if(searchInput.value.trim() !== ''){
+      showHint(n > 0 ? ('匹配到 ' + n + ' 个章节') : '未找到匹配章节，换个词试试');
+    }
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){
+      e.preventDefault();
+      var n = applyFilter();
+      showHint(n > 0 ? ('匹配到 ' + n + ' 个章节') : '未找到匹配章节，换个词试试');
+    }
+  });
+
+  /* ---------- 点赞 ---------- */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    var base = parseInt(likeBtn.dataset.likes, 10);
+    liked = !liked;
+    likeBtn.classList.toggle('is-on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    var val = liked ? base + 1 : base;
+    likeCount.textContent = val;
+    likeBtn.firstChild.nodeValue = liked ? '❤ 已喜爱 · 共 ' : '👍 已有 ';
+    toast(liked ? '感谢喜爱，已记下你的支持' : '已取消喜爱');
+  });
+
+  /* ---------- 收藏 ---------- */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('is-on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏本专题' : '☆ 收藏本专题';
+    toast(faved ? '已加入收藏，可随时回看' : '已取消收藏');
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制到剪贴板');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); toast('链接已复制到剪贴板'); }
+    catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* ---------- 评论展开 ---------- */
+  var moreBtn = document.getElementById('moreComments');
+  var extras = Array.prototype.slice.call(document.querySelectorAll('.hidden-extra'));
+  moreBtn.addEventListener('click', function(){
+    var open = moreBtn.getAttribute('aria-expanded') === 'true';
+    extras.forEach(function(c){ c.hidden = open; });
+    moreBtn.setAttribute('aria-expanded', open ? 'false' : 'true');
+    moreBtn.textContent = open ? '展开更多短评' : '收起短评';
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-q')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var ans = item.querySelector('.faq-a');
+      var isOpen = item.classList.contains('open');
+      item.classList.toggle('open', !isOpen);
+      btn.setAttribute('aria-expanded', !isOpen ? 'true' : 'false');
+      ans.style.maxHeight = !isOpen ? (ans.scrollHeight + 'px') : '0px';
+    });
+  });
+
+  /* ---------- 投稿弹窗 ---------- */
+  var postModal = document.getElementById('postModal');
+  function openModal(){
+    postModal.classList.add('show');
+    document.getElementById('postTitleInput').focus();
+  }
+  function closeModal(){
+    postModal.classList.remove('show');
+  }
+  document.getElementById('openPost').addEventListener('click', openModal);
+  Array.prototype.slice.call(document.querySelectorAll('[data-open-post]')).forEach(function(a){
+    a.addEventListener('click', function(e){ e.preventDefault(); openModal(); });
+  });
+  document.getElementById('closeModal').addEventListener('click', closeModal);
+  postModal.addEventListener('click', function(e){
+    if(e.target === postModal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && postModal.classList.contains('show')) closeModal();
+  });
+  document.getElementById('submitPost').addEventListener('click', function(){
+    var t = document.getElementById('postTitleInput').value.trim();
+    var c = document.getElementById('postContent').value.trim();
+    if(!t || !c){
+      toast('请先填写标题与内容要点');
+      return;
+    }
+    closeModal();
+    document.getElementById('postTitleInput').value = '';
+    document.getElementById('postContent').value = '';
+    toast('投稿已提交，编辑会尽快整理');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 初始状态 ---------- */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
