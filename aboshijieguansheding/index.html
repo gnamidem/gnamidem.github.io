@@ -1,0 +1,963 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>abo世界观设定的小说_原创长篇连载_信息素与契约题材推荐</title>
+<meta name="description" content="abo世界观设定的小说原创站，专注Alpha、Beta、Omega三性与信息素、标记、契约设定，提供长篇连载、人物档案与读者讨论。">
+<meta name="keywords" content="abo世界观设定的小说,信息素设定,Omega与Alpha,标记与契约,原创连载小说">
+<meta name="author" content="墨息原创文学">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.moxiworld.example/">
+<meta property="og:title" content="abo世界观设定的小说_原创长篇连载_信息素与契约题材推荐">
+<meta property="og:description" content="abo世界观设定的小说原创站，专注Alpha、Beta、Omega三性与信息素、标记、契约设定，提供长篇连载、人物档案与读者讨论。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"墨息原创文学",
+      "url":"https://www.moxiworld.example/",
+      "description":"专注abo世界观设定的小说原创连载与信息素题材阅读平台",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.moxiworld.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"墨息原创文学",
+      "url":"https://www.moxiworld.example/",
+      "foundingDate":"2019-04-12",
+      "description":"原创abo世界观设定的小说创作与阅读品牌，长期连载三性社会、信息素与契约关系题材长篇作品。"
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#4a3d8f;
+  --brand-deep:#2f2760;
+  --brand-soft:#7b6ec4;
+  --accent:#e08a4b;
+  --ink:#1d1b2a;
+  --ink-2:#3a3650;
+  --muted:#6b6785;
+  --line:#ddd9ee;
+  --paper:#f7f6fc;
+  --paper-2:#edebf8;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(47,39,96,.12);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.85;
+  font-size:clamp(15px,.4vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;color:var(--ink)}
+h2{font-size:clamp(1.4rem,2.2vw,2rem)}
+h3{font-size:clamp(1.1rem,1.4vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* 顶部进度条 */
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand),var(--accent));z-index:120;transition:width .1s linear}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(247,246,252,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:clamp(1.15rem,1.6vw,1.45rem);font-weight:800;letter-spacing:.04em;
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand-soft) 60%,var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  white-space:nowrap;
+}
+.logo small{display:block;font-size:.62rem;font-weight:600;letter-spacing:.22em;color:var(--muted);-webkit-text-fill-color:var(--muted)}
+.nav{margin-left:auto;display:flex;gap:.25rem;align-items:center;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .85rem;border-radius:999px;font-size:.92rem;font-weight:600;color:var(--ink-2);
+  transition:background .2s,color .2s,transform .2s;
+}
+.nav a:hover{background:var(--paper-2);color:var(--brand-deep);transform:translateY(-1px)}
+.nav a[aria-current="page"]{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.9rem;cursor:pointer;font-weight:600;
+}
+.nav-toggle:hover{background:var(--brand-deep)}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(123,110,196,.35),transparent 70%),
+    radial-gradient(760px 380px at 92% 8%,rgba(224,138,75,.28),transparent 70%),
+    linear-gradient(160deg,var(--brand-deep),#1f1a44 55%,#2a2350);
+  color:#eae7fb;
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(3rem,7vw,5.5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(rgba(255,255,255,.10) 1px,transparent 1px);
+  background-size:26px 26px;opacity:.5;
+}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero h1{color:#fff;font-size:clamp(1.75rem,3.6vw,2.9rem);letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{color:#cfc9ee;font-size:clamp(1rem,1.2vw,1.12rem);max-width:60ch}
+.hero-tags{display:flex;gap:.5rem;flex-wrap:wrap;margin:1.4rem 0}
+.hero-tags span{
+  border:1px solid rgba(255,255,255,.28);padding:.28rem .8rem;border-radius:999px;
+  font-size:.82rem;color:#e4e0fa;background:rgba(255,255,255,.06)
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:.4rem}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#2a1c09}
+.btn-primary:hover{background:#f0a063;color:#2a1c09;transform:translateY(-2px);box-shadow:0 10px 24px rgba(224,138,75,.35)}
+.btn-ghost{background:transparent;color:#eae7fb;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff;border-color:#fff}
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);
+  border-radius:var(--radius);padding:1.4rem;backdrop-filter:blur(6px);
+}
+.hero-card h3{color:#fff;font-size:1rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.hero-card li{display:flex;gap:.7rem;font-size:.9rem;color:#d7d2f2;border-bottom:1px dashed rgba(255,255,255,.16);padding-bottom:.7rem}
+.hero-card li:last-child{border-bottom:0;padding-bottom:0}
+.hero-card li b{color:#fff;font-weight:700;flex:0 0 auto}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.15)}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{font-size:.78rem;color:#cfc9ee;padding:.55rem .8rem;background:rgba(0,0,0,.28)}
+
+/* 通用 section */
+section{padding:clamp(2.6rem,5vw,4.2rem) 0}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.eyebrow{
+  display:inline-block;font-size:.76rem;letter-spacing:.22em;font-weight:700;
+  color:var(--brand);background:var(--paper-2);padding:.3rem .85rem;border-radius:999px;margin-bottom:.8rem
+}
+.section-head h2{margin-bottom:.5rem}
+.section-head p{color:var(--muted)}
+.alt{background:var(--white)}
+
+/* 世界观三性 */
+.cards-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(47,39,96,.18);border-color:var(--brand-soft)}
+.card h3{color:var(--brand-deep);display:flex;align-items:center;gap:.5rem}
+.card h3::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--accent);flex:0 0 auto}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:.6rem}
+.card .meta{font-size:.8rem;color:var(--muted);letter-spacing:.05em}
+
+/* 书架 / 筛选 */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-2);
+  padding:.45rem 1rem;border-radius:999px;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s,transform .2s;
+}
+.chip:hover{border-color:var(--brand-soft);color:var(--brand-deep);transform:translateY(-1px)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{display:flex;gap:.5rem;margin-left:auto;flex-wrap:wrap}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.9rem;min-width:min(260px,60vw);
+  background:var(--white);color:var(--ink);font-family:inherit;
+}
+.search-box input::placeholder{color:#9a96b2}
+.count-note{font-size:.84rem;color:var(--muted);margin-bottom:1rem}
+.books{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.book{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+}
+.book:hover{transform:translateY(-6px);box-shadow:0 20px 44px rgba(47,39,96,.2)}
+.book figure{margin:0;position:relative;overflow:hidden}
+.book figure img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.book:hover figure img{transform:scale(1.06)}
+.book .badge{
+  position:absolute;top:.8rem;left:.8rem;background:rgba(47,39,96,.86);color:#fff;
+  font-size:.74rem;padding:.2rem .7rem;border-radius:999px;letter-spacing:.06em
+}
+.book-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;flex:1}
+.book-body h3{font-size:1.08rem;margin-bottom:.4rem}
+.book-body p{font-size:.9rem;color:var(--ink-2);margin-bottom:.8rem}
+.book-tags{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.9rem}
+.book-tags span{font-size:.74rem;background:var(--paper-2);color:var(--brand-deep);padding:.16rem .6rem;border-radius:6px;font-weight:600}
+.book-foot{display:flex;align-items:center;gap:.6rem;margin-top:auto;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-2);
+  border-radius:999px;padding:.32rem .8rem;font-size:.82rem;cursor:pointer;font-weight:600;
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .2s;font-family:inherit;
+}
+.act:hover{border-color:var(--brand-soft);color:var(--brand-deep)}
+.act.liked{background:#fde9ea;border-color:#e58a92;color:#b83a49}
+.act.saved{background:#e8f5ee;border-color:#7fc19b;color:#2a8a58}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--muted);padding:2.5rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--white)
+}
+
+/* 人物档案 */
+.profiles{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3rem}
+.profile{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  text-align:center;transition:transform .25s,box-shadow .25s;box-shadow:var(--shadow)
+}
+.profile:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(47,39,96,.18)}
+.profile img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.profile .p-body{padding:1rem .9rem 1.2rem}
+.profile h3{font-size:1rem;margin-bottom:.2rem}
+.profile .role{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.1em}
+.profile p{font-size:.85rem;color:var(--muted);margin:.5rem 0 0}
+
+/* 设定解析 */
+.accordion{display:grid;gap:.8rem;max-width:900px}
+.acc-item{background:var(--white);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.acc-btn{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;
+  font-weight:700;color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  align-items:center;font-family:inherit;
+}
+.acc-btn:hover{background:var(--paper)}
+.acc-btn .icon{font-size:1.2rem;color:var(--accent);transition:transform .25s}
+.acc-item.open .acc-btn .icon{transform:rotate(45deg)}
+.acc-panel{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.acc-panel .inner{padding:0 1.2rem 1.2rem;color:var(--ink-2);font-size:.94rem}
+
+/* 资讯动态 */
+.news{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.news-item{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  transition:border-color .25s,transform .25s
+}
+.news-item:hover{border-color:var(--brand-soft);transform:translateY(-4px)}
+.news-item time{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.06em}
+.news-item h3{font-size:1.02rem;margin:.4rem 0 .5rem}
+.news-item p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* 互动区 */
+.discuss{display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:start}
+.comment-card,.tip-card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow)}
+.comment-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:1rem}
+.comment-list li{display:flex;gap:.8rem;border-bottom:1px dashed var(--line);padding-bottom:.9rem}
+.avatar{
+  width:40px;height:40px;flex:0 0 auto;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-soft),var(--accent));
+  display:grid;place-items:center;color:#fff;font-weight:800;font-size:.9rem
+}
+.comment-list strong{font-size:.9rem}
+.comment-list p{font-size:.88rem;color:var(--ink-2);margin:.15rem 0 0}
+.toast-wrap{position:fixed;left:50%;bottom:2rem;transform:translateX(-50%);z-index:200;display:grid;gap:.5rem;pointer-events:none}
+.toast{
+  background:rgba(29,27,42,.94);color:#fff;padding:.65rem 1.3rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 10px 26px rgba(0,0,0,.28);animation:toastIn .25s ease both
+}
+@keyframes toastIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+
+/* 表单 */
+.subscribe-form{display:grid;gap:.8rem}
+.subscribe-form label{font-size:.86rem;font-weight:700;color:var(--ink-2)}
+.subscribe-form input,.subscribe-form textarea{
+  width:100%;border:1px solid var(--line);border-radius:12px;padding:.7rem .9rem;font-size:.92rem;
+  font-family:inherit;color:var(--ink);background:var(--paper)
+}
+.subscribe-form input:focus,.subscribe-form textarea:focus{background:#fff;border-color:var(--brand-soft)}
+.form-note{font-size:.78rem;color:var(--muted)}
+
+/* 页脚 */
+footer{
+  background:linear-gradient(160deg,#241e4d,#160f31);color:#c8c2ea;
+  padding:clamp(2.4rem,5vw,3.4rem) 0 1.4rem;margin-top:1rem
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer h4{color:#fff;font-size:.95rem;letter-spacing:.1em;margin-bottom:.9rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+footer a{color:#c8c2ea;font-size:.88rem}
+footer a:hover{color:var(--accent)}
+footer p{font-size:.88rem;color:#a9a3cc}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8f89b4
+}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;z-index:150;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.05rem;box-shadow:0 10px 26px rgba(47,39,96,.35);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .3s
+}
+.back-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.back-top:hover{background:var(--brand-deep)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .books,.cards-3,.news{grid-template-columns:repeat(2,1fr)}
+  .profiles{grid-template-columns:repeat(2,1fr)}
+  .discuss{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    width:100%;flex-direction:column;align-items:stretch;gap:.15rem;
+    max-height:0;overflow:hidden;transition:max-height .32s ease;margin-left:0
+  }
+  .nav.open{max-height:420px;padding-top:.4rem}
+  .nav a{padding:.6rem .8rem;border-radius:10px}
+  .books,.cards-3,.news{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .header-inner{padding:.6rem 0}
+}
+@media (max-width:480px){
+  .profiles{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.01ms !important;transition-duration:.01ms !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="墨息原创文学 首页">墨息原创文学<small>ABO WORLD ORIGINAL FICTION</small></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 目录</button>
+    <nav class="nav" id="mainNav" aria-label="页内导航">
+      <a href="#world" aria-current="page">世界观</a>
+      <a href="#bookshelf">作品书架</a>
+      <a href="#characters">人物档案</a>
+      <a href="#setting">设定解析</a>
+      <a href="#news">连载动态</a>
+      <a href="#community">读者互动</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow" style="background:rgba(255,255,255,.12);color:#ffd9b8">原创长篇 · 稳定周更</span>
+        <h1>abo世界观设定的小说<em>：</em>把三性与信息素写成一段可被相信的人生</h1>
+        <p class="lead">这里聚集了一支专注 abo世界观设定的小说 创作团队。我们围绕 Alpha、Beta、Omega 的社会分工、信息素气味体系、临时标记与永久契约，构建具有法律、医学与伦理细节的长篇叙事，让设定不再是背景板，而是推动人物命运的力量。</p>
+        <div class="hero-tags">
+          <span>Alpha / Beta / Omega</span>
+          <span>信息素描写</span>
+          <span>标记与契约</span>
+          <span>抑制剂与发情期</span>
+          <span>平权议题</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#bookshelf">查看全部连载</a>
+          <a class="btn btn-ghost" href="#setting">先读设定解析</a>
+        </div>
+      </div>
+      <div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="abo世界观设定的小说中的夜色城市与信息素氛围场景" loading="lazy" width="900" height="675">
+          <figcaption>《夜航余味》场景概念图：雨夜港口，信息素浓度监测站</figcaption>
+        </figure>
+        <div class="hero-card" style="margin-top:1.1rem">
+          <h3>本周连载进度</h3>
+          <ul>
+            <li><b>周三</b>《夜航余味》第 27 章 · 港务局听证会</li>
+            <li><b>周五</b>《第七种抑制剂》第 14 章 · 临床试验</li>
+            <li><b>周日</b>《灰塔日记》第 39 章 · 塔底谈判</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 世界观 -->
+  <section id="world">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">世界观基石</span>
+        <h2>三性社会：abo世界观设定的小说如何做到可信</h2>
+        <p>一套能长期支撑百万字的设定，必须回答三个问题：身体如何运作，社会如何分配权力，个体如何争取自由。我们从这三种性别的生理与制度两端同时落笔。</p>
+      </div>
+      <div class="cards-3">
+        <article class="card">
+          <h3>Alpha：气味上的主导者</h3>
+          <p>在 abo世界观设定的小说 里，Alpha 常被写成信息素的绝对优势方。我们更关注这种优势如何被制度放大：优先录取、继承权偏向、发情期免责条款。作品中的 Alpha 主角往往要先学会为自己的气味负责，才谈得上掌控他人。</p>
+          <p class="meta">关键词：信息素压制 · 腺体敏感 · 社会优待</p>
+        </article>
+        <article class="card">
+          <h3>Beta：被忽略的大多数</h3>
+          <p>Beta 没有强烈信息素，也不进入发情周期，因此常被写成"安全的中立者"。但在一部认真的 abo世界观设定的小说 中，Beta 恰恰是社会运转的基石：他们掌握检测、执法、医药与文书，是平权运动中最容易被忽视也最关键的一环。</p>
+          <p class="meta">关键词：气味免疫 · 中立仲裁 · 制度红利</p>
+        </article>
+        <article class="card">
+          <h3>Omega：从被定义到自我定义</h3>
+          <p>Omega 的信息素带来脆弱，也带来独特的社会网络。我们笔下的大部分 Omega 主角都拒绝被"承受者"这一标签固定：有人成为毒理研究员，有人成为契约律师，有人公开拒签永久标记同意书。这正是 abo世界观设定的小说 最有张力的部分。</p>
+          <p class="meta">关键词：发情期 · 抑制剂 · 自决权</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 书架 -->
+  <section id="bookshelf" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">作品书架</span>
+        <h2>正在连载的 abo世界观设定的小说</h2>
+        <p>筛选标签或用关键词检索书名、设定与人物。每部作品都标注信息素主调与核心冲突，方便你快速找到想读的那一本。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="悬疑" aria-pressed="false">悬疑</button>
+        <button class="chip" data-filter="都市" aria-pressed="false">都市</button>
+        <button class="chip" data-filter="医疗" aria-pressed="false">医疗</button>
+        <button class="chip" data-filter="学院" aria-pressed="false">学院</button>
+        <div class="search-box">
+          <label for="searchInput" class="visually-hidden" style="position:absolute;left:-9999px">搜索作品</label>
+          <input id="searchInput" type="search" placeholder="搜索书名、信息素或人物…" autocomplete="off">
+        </div>
+      </div>
+      <p class="count-note" id="countNote" role="status" aria-live="polite">共 6 部作品</p>
+
+      <div class="books" id="bookGrid">
+
+        <article class="book" data-tags="悬疑 都市" data-keywords="夜航余味 信息素 雨夜 港口 抑制剂 契约 闻肆 Alpha">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="《夜航余味》封面氛围：abo世界观设定的小说中的雨夜港口与灯塔" loading="lazy" width="800" height="500">
+            <span class="badge">悬疑 · 周更</span>
+          </figure>
+          <div class="book-body">
+            <h3>夜航余味</h3>
+            <p>港口城市连续出现气味失窃案，Omega 法医闻肆在检测站发现一条不属于任何登记腺体的信息素。Alpha 港务官与他对峙又合作，两人之间的关系被一份临时标记协议彻底改写。</p>
+            <div class="book-tags"><span>Alpha×Omega</span><span>信息素：雪松混海盐</span><span>契约谈判</span></div>
+            <div class="book-foot">
+              <button class="act like-btn" data-count="328" aria-pressed="false">♥ 点赞 <span class="num">328</span></button>
+              <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn" data-title="夜航余味">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-tags="医疗 都市" data-keywords="第七种抑制剂 临床 试验 医疗 药企 Beta 白砚 信息素">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=800&q=70" alt="《第七种抑制剂》封面氛围：医药实验室中正在检测信息素样本" loading="lazy" width="800" height="500">
+            <span class="badge">医疗 · 双周更</span>
+          </figure>
+          <div class="book-body">
+            <h3>第七种抑制剂</h3>
+            <p>Beta 药理学博士白砚带队研发第七代抑制剂，却发现临床试验对象名单被刻意替换。副作用不是过敏，而是长期的信息素记忆缺失。她必须决定公开数据，还是保住项目。</p>
+            <div class="book-tags"><span>Beta主角</span><span>信息素：无菌金属调</span><span>科研伦理</span></div>
+            <div class="book-foot">
+              <button class="act like-btn" data-count="276" aria-pressed="false">♥ 点赞 <span class="num">276</span></button>
+              <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn" data-title="第七种抑制剂">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-tags="学院 悬疑" data-keywords="灰塔日记 学院 塔楼 学生 信息素 标记 校园 家族">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=70" alt="《灰塔日记》封面氛围：abo世界观设定的小说中的旧式塔楼与学院长廊" loading="lazy" width="800" height="500">
+            <span class="badge">学院 · 周更</span>
+          </figure>
+          <div class="book-body">
+            <h3>灰塔日记</h3>
+            <p>寄宿学院最高的灰塔里封存着历届学生的腺体登记簿。转学生无意间翻到一页被撕掉的记录，上面写着自己的名字与一个从未存在的标记编号。家族、学院与旧契约同时开始松动。</p>
+            <div class="book-tags"><span>群像</span><span>信息素：旧纸与鸢尾</span><span>校园谜题</span></div>
+            <div class="book-foot">
+              <button class="act like-btn" data-count="512" aria-pressed="false">♥ 点赞 <span class="num">512</span></button>
+              <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn" data-title="灰塔日记">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-tags="都市 悬疑" data-keywords="薄荷与铁锈 都市 纹身 机车 信息素 契约 黑白 律师">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="《薄荷与铁锈》封面氛围：abo世界观设定的小说中的城市天台与夜灯" loading="lazy" width="800" height="500">
+            <span class="badge">都市 · 连载中</span>
+          </figure>
+          <div class="book-body">
+            <h3>薄荷与铁锈</h3>
+            <p>退役格斗手的信息素被伪造成违禁药剂名录中的第 43 条，法官助理为了翻案，第一次认真读完一部关于腺体保护法的细则。两种截然不同的气味，在同一间庭审室里相互试探。</p>
+            <div class="book-tags"><span>强对抗</span><span>信息素：薄荷与铁锈</span><span>法律线</span></div>
+            <div class="book-foot">
+              <button class="act like-btn" data-count="389" aria-pressed="false">♥ 点赞 <span class="num">389</span></button>
+              <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn" data-title="薄荷与铁锈">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-tags="学院 都市" data-keywords="北纬三十七度 气象 信息素 温度 学院 观测站 群像">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=800&q=70" alt="《北纬三十七度》封面氛围：群山之上的气味观测站" loading="lazy" width="800" height="500">
+            <span class="badge">慢热 · 连载中</span>
+          </figure>
+          <div class="book-body">
+            <h3>北纬三十七度</h3>
+            <p>高原气味观测站里，三位实习研究员记录信息素随海拔变化的曲线。数据可以量化浓度，却无法量化一个人在发情期前夜做出的选择。这是一部关于克制与边界感的群像作品。</p>
+            <div class="book-tags"><span>慢热群像</span><span>信息素：雪水与冷杉</span><span>高原科幻</span></div>
+            <div class="book-foot">
+              <button class="act like-btn" data-count="204" aria-pressed="false">♥ 点赞 <span class="num">204</span></button>
+              <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn" data-title="北纬三十七度">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-tags="医疗 悬疑" data-keywords="腺体说明书 医疗 手册 腺体 手术 标记 医院 纪实">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?auto=format&fit=crop&w=800&q=70" alt="《腺体说明书》封面氛围：abo世界观设定的小说中的腺体医疗手册与器械" loading="lazy" width="800" height="500">
+            <span class="badge">纪实感 · 双周更</span>
+          </figure>
+          <div class="book-body">
+            <h3>腺体说明书</h3>
+            <p>一份被退回的《腺体外科手术知情同意书》，牵出医院内部关于临时标记手术的灰色记录。写作者以近乎病历的笔法，记录每一次麻醉、每一段无人认领的信息素残留。</p>
+            <div class="book-tags"><span>病历体</span><span>信息素：碘伏与柑橘</span><span>医疗伦理</span></div>
+            <div class="book-foot">
+              <button class="act like-btn" data-count="431" aria-pressed="false">♥ 点赞 <span class="num">431</span></button>
+              <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy-btn" data-title="腺体说明书">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 人物档案 -->
+  <section id="characters">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">人物档案</span>
+        <h2>读者投票最多的 abo世界观设定的小说 主角</h2>
+        <p>人物是设定的出口。以下角色均来自本站正在连载的 abo世界观设定的小说 作品，呈现其性别、信息素主调与核心矛盾。</p>
+      </div>
+      <div class="profiles">
+        <article class="profile">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=500&q=70" alt="角色闻肆肖像：abo世界观设定的小说《夜航余味》中的Omega法医" loading="lazy" width="500" height="500">
+          <div class="p-body">
+            <h3>闻肆</h3>
+            <p class="role">OMEGA · 法医</p>
+            <p>信息素：雪松混海盐。习惯在解剖室开冷风，避免气味干扰判断。</p>
+          </div>
+        </article>
+        <article class="profile">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=500&q=70" alt="角色沈屿肖像：abo世界观设定的小说中的Alpha港务官" loading="lazy" width="500" height="500">
+          <div class="p-body">
+            <h3>沈屿</h3>
+            <p class="role">ALPHA · 港务官</p>
+            <p>信息素：烧木材与海风。签过三份被撤回的永久标记申请。</p>
+          </div>
+        </article>
+        <article class="profile">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=500&q=70" alt="角色白砚肖像：abo世界观设定的小说《第七种抑制剂》中的Beta药理学博士" loading="lazy" width="500" height="500">
+          <div class="p-body">
+            <h3>白砚</h3>
+            <p class="role">BETA · 药理博士</p>
+            <p>信息素：无菌金属调。实验室最常说的一句话是：数据不会替人签名。</p>
+          </div>
+        </article>
+        <article class="profile">
+          <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=500&q=70" alt="角色程也肖像：abo世界观设定的小说中的家事律师" loading="lazy" width="500" height="500">
+          <div class="p-body">
+            <h3>程也</h3>
+            <p class="role">OMEGA · 家事律师</p>
+            <p>信息素：鸢尾与旧纸。专接被撤销的标记登记案，开庭从不带助理。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 设定解析 -->
+  <section id="setting" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">设定解析</span>
+        <h2>写一部 abo世界观设定的小说，绕不开的五个技术问题</h2>
+        <p>点击展开查看。这些条目既是我们内部的写作规范，也是新手作者最常提问的部分。</p>
+      </div>
+      <div class="accordion" id="accordion">
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">一、信息素到底是一种什么"物质"？<span class="icon">＋</span></button>
+          <div class="acc-panel"><div class="inner">
+            在 abo世界观设定的小说 中，把信息素处理成一种可检测、可留存、可被实验室分析的挥发性气味信号，往往比写成玄学更耐用。它应该具备浓度、衰减时间、扩散半径，以及一个有争议的问题：人能否伪造。我们的作品集采用"腺体分泌—汗液扩散—环境吸附"三层模型，让破案、医疗与法庭戏都能挂得上钩。
+          </div></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">二、永久标记不可逆吗？<span class="icon">＋</span></button>
+          <div class="acc-panel"><div class="inner">
+            不可逆会让故事失去选择权，可逆又会让感情变轻。折中方案是：永久标记在规范医学上具有极低撤回率，但存在"抑制—褪色—残留"的漫长过程，并伴随法律后果。这样一来，一份标记同意书就足以构成一整部 abo世界观设定的小说 的冲突核心。
+          </div></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">三、发情期如何写得克制而有张力？<span class="icon">＋</span></button>
+          <div class="acc-panel"><div class="inner">
+            替角色留出"仍然在思考"的时刻。我们通常设置外部压力，例如考核、手术、开庭，让角色在身体失控的同时必须处理紧急事务。发情期的紧张来自不得不维持理性，而不是理性消失。这是让 abo世界观设定的小说 区别于套路写作的关键。
+          </div></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">四、怎样让 Beta 不是工具人？<span class="icon">＋</span></button>
+          <div class="acc-panel"><div class="inner">
+            给 Beta 独立的职业线、利益与判断标准。他们可能既不完全支持 Omega 平权，也不愿成为 Alpha 的同谋。Beta 的怀疑与阻挠，往往构成 abo世界观设定的小说 中最真实的社会阻力。读者会记住那些有立场而非只有立场的角色。
+          </div></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">五、设定集需要写多少才够？<span class="icon">＋</span></button>
+          <div class="acc-panel"><div class="inner">
+            足够支撑前十章即可，剩下一半在写作中长出来。我们建议至少准备四份文档：腺体医学摘要、标记与契约法律条文、信息素气味词库、社会职务表。四份文档合计不超过六千字，却能让一部 abo世界观设定的小说 在几十万字后仍然自洽。
+          </div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯动态 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">连载动态</span>
+        <h2>平台近期更新与创作情报</h2>
+        <p>编辑部与作者群同步的连载安排、番外计划与设定修订，帮助读者跟上 abo世界观设定的小说 的阅读节奏。</p>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+          <h3>《夜航余味》第二卷开启：港口听证会删节版公开</h3>
+          <p>第二卷主线转入信息素监管立法争议，作者补充了港务局内部的三份证词附录，读者可在章节评论区对照阅读。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-26">2026 年 11 月 26 日</time>
+          <h3>《第七种抑制剂》临床数据线完成复核</h3>
+          <p>为保证医疗线的严谨度，作者邀请药学背景读者复核了抑制剂剂量表与副作用描述，第 14 章已按修订稿更新。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-19">2026 年 11 月 19 日</time>
+          <h3>新企划《北纬三十七度》征集气味词库</h3>
+          <p>编辑部向读者征集高原场景的信息素描写用词，入选词条将署名收录进作品的设定附录，投稿入口开放至本月底。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 互动 -->
+  <section id="community" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">读者互动</span>
+        <h2>关于 abo世界观设定的小说 的讨论与来信</h2>
+        <p>分享你最在意的设定细节，或告诉我们下一部作品该往哪个方向写。编辑部每周整理一次来信。</p>
+      </div>
+      <div class="discuss">
+        <div class="comment-card">
+          <h3>热门讨论</h3>
+          <ul class="comment-list">
+            <li>
+              <span class="avatar" aria-hidden="true">洛</span>
+              <div>
+                <strong>洛栖</strong>
+                <p>《灰塔日记》里那份被撕掉的登记簿那一页，我猜是家族为了保护 Beta 继承人做的。作者的 abo世界观设定的小说 从来不只是恋爱，制度细节很过瘾。</p>
+              </div>
+            </li>
+            <li>
+              <span class="avatar" aria-hidden="true">陈</span>
+              <div>
+                <strong>陈野</strong>
+                <p>白砚这条药理学线把我圈进来了。以前看 abo世界观设定的小说 总觉得反派太好认，这里的阻力来自流程和沉默，反而更真实。</p>
+              </div>
+            </li>
+            <li>
+              <span class="avatar" aria-hidden="true">叙</span>
+              <div>
+                <strong>江叙白</strong>
+                <p>信息素描写能不能出一期词库？比如"雪松混海盐"这样的组合，很想看出作者怎么把气味和人物性格对应起来。</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="tip-card">
+          <h3>订阅更新 / 投稿设定</h3>
+          <form class="subscribe-form" id="subscribeForm" novalidate>
+            <label for="subEmail">接收每周连载预告</label>
+            <input id="subEmail" type="email" placeholder="你的邮箱，例如 reader@example.com" required>
+            <label for="subIdea">写下你的设定灵感（可选）</label>
+            <textarea id="subIdea" rows="4" placeholder="例如：一个只承认临时标记的城市，会怎样处理永久契约？"></textarea>
+            <button class="btn btn-primary" type="submit">提交</button>
+            <p class="form-note">提交后将获得本站更新提醒，同时也可能被选入下一部作品的设定附录。</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>墨息原创文学</h4>
+        <p>专注 abo世界观设定的小说 创作与阅读。我们相信设定不是装饰，而是人物命运的第一推动力。平台长期连载三性社会、信息素与契约关系题材的原创长篇小说。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#world">三性世界观</a></li>
+          <li><a href="#bookshelf">作品书架</a></li>
+          <li><a href="#characters">人物档案</a></li>
+          <li><a href="#setting">设定解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>题材索引</h4>
+        <ul>
+          <li><a href="#bookshelf">信息素设定</a></li>
+          <li><a href="#bookshelf">标记与契约</a></li>
+          <li><a href="#bookshelf">抑制剂与医疗</a></li>
+          <li><a href="#news">连载动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与投稿</h4>
+        <ul>
+          <li><a href="#community">读者来信</a></li>
+          <li><a href="#community">设定投稿</a></li>
+          <li><a href="#news">合作洽谈</a></li>
+          <li><a href="#top">回到页首</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 墨息原创文学 · abo世界观设定的小说 原创连载</span>
+      <span>页面内容为品牌展示示例，作品与人物均为原创虚构</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast-wrap" id="toastWrap" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 目录';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 目录';
+    }
+  });
+
+  /* ---------- 滚动进度条 & 回到顶部 ---------- */
+  var progress = document.getElementById('progress');
+  var backTop = document.getElementById('backTop');
+  function onScroll(){
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var pct = max > 0 ? (h.scrollTop / max) * 100 : 0;
+    progress.style.width = pct + '%';
+    if(h.scrollTop > 480){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- Toast ---------- */
+  var toastWrap = document.getElementById('toastWrap');
+  function toast(msg){
+    var el = document.createElement('div');
+    el.className = 'toast';
+    el.textContent = msg;
+    toastWrap.appendChild(el);
+    setTimeout(function(){ el.remove(); }, 2200);
+  }
+
+  /* ---------- 书架筛选 + 搜索 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var books = Array.prototype.slice.call(document.querySelectorAll('#bookGrid .book'));
+  var searchInput = document.getElementById('searchInput');
+  var countNote = document.getElementById('countNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    books.forEach(function(b){
+      var tags = b.getAttribute('data-tags') || '';
+      var kw = b.getAttribute('data-keywords') || '';
+      var text = (kw + ' ' + b.textContent).toLowerCase();
+      var passTag = currentFilter === 'all' || tags.indexOf(currentFilter) !== -1;
+      var passQ = q === '' || text.indexOf(q) !== -1;
+      var show = passTag && passQ;
+      b.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    var old = document.querySelector('.empty');
+    if(old) old.remove();
+    if(visible === 0){
+      var empty = document.createElement('p');
+      empty.className = 'empty';
+      empty.textContent = '没有找到匹配的作品，试试“信息素”“医疗”或清空搜索词。';
+      document.getElementById('bookGrid').appendChild(empty);
+      countNote.textContent = '共 0 部作品';
+    } else {
+      countNote.textContent = '共 ' + visible + ' 部作品';
+    }
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      c.setAttribute('aria-pressed','true');
+      currentFilter = c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? base + 1 : base;
+      if(liked) toast('已点赞，感谢支持这部 abo世界观设定的小说');
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入书架收藏' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.getAttribute('data-title');
+      var url = location.origin + location.pathname + '#bookshelf';
+      var text = '《' + title + '》— ' + url;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          toast('已复制《' + title + '》阅读链接');
+        }).catch(function(){ toast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        toast('已生成链接：《' + title + '》');
+      }
+    });
+  });
+
+  /* ---------- FAQ 手风琴 ---------- */
+  document.querySelectorAll('.acc-item').forEach(function(item){
+    var btn = item.querySelector('.acc-btn');
+    var panel = item.querySelector('.acc-panel');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.acc-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.acc-btn').setAttribute('aria-expanded','false');
+        other.querySelector('.acc-panel').style.maxHeight = '0px';
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* ---------- 表单提交 ---------- */
+  var form = document.getElementById('subscribeForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail');
+    var val = email.value.trim();
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!re.test(val)){
+      toast('请输入有效的邮箱地址');
+      email.focus();
+      return;
+    }
+    toast('订阅成功，连载预告将发送至 ' + val);
+    form.reset();
+  });
+
+  /* ---------- 导航高亮（IntersectionObserver） ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window && sections.length){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            if(a.getAttribute('href') === '#' + entry.target.id){
+              a.setAttribute('aria-current','page');
+            } else {
+              a.removeAttribute('aria-current');
+            }
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
